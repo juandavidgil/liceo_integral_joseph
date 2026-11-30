@@ -1,7 +1,8 @@
+
 import GaleriaCeremonia from "./GaleriaCeremonia";
 
 const archivosProm5 = import.meta.glob(
-    "/src/assets/Prom5_*.jpeg",
+    "/src/assets/prom5-*.jpeg",
     {
         eager: true,
         query: "?url",
@@ -10,7 +11,7 @@ const archivosProm5 = import.meta.glob(
 );
 
 const archivosGrado = import.meta.glob(
-    "/src/assets/grado_*.jpeg",
+    "/src/assets/grado-*.jpeg",
     {
         eager: true,
         query: "?url",
@@ -18,14 +19,11 @@ const archivosGrado = import.meta.glob(
     }
 );
 
-console.log("Rutas Prom5:", Object.keys(archivosProm5));
-console.log("Rutas Grado:", Object.keys(archivosGrado));
+const imagenesProm5 = Object.values(archivosProm5).sort();
+const imagenesGrado = Object.values(archivosGrado).sort();
 
-const imagenesProm5 = Object.values(archivosProm5);
-const imagenesGrado = Object.values(archivosGrado);
-
-console.log("Total Prom5:", imagenesProm5.length);
-console.log("Total Grado:", imagenesGrado.length);
+console.log("Promoción quinto:", imagenesProm5.length);
+console.log("Ceremonia grados:", imagenesGrado.length);
 
 function PromGrado() {
     return (

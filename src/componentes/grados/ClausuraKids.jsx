@@ -1,7 +1,7 @@
 import GaleriaCeremonia from "./GaleriaCeremonia";
 
 const archivos = import.meta.glob(
-    "/src/assets/clausuraKids_*.jpeg",
+    "/src/assets/clausuraKids-*.jpeg",
     {
         eager: true,
         query: "?url",

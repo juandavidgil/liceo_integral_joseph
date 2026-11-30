@@ -2,10 +2,10 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./Grados.css";
 
-import gradoImg from "/src/assets/Prom5_8.jpeg";
-import transicionImg from "/src/assets/PromTransicion_13.jpeg";
-import kidsImg from "/src/assets/ClausuraKids_1.jpeg";
-import clausuraImg from "/src/assets/Clausura2026_2.jpeg";
+import gradoImg from "/src/assets/Prom5-8.jpeg";
+import transicionImg from "/src/assets/PromTransicion-13.jpeg";
+import kidsImg from "/src/assets/ClausuraKids-1.jpeg";
+import clausuraImg from "/src/assets/Clausura2026-2.jpeg";
 
 const ceremonias = [
     {
