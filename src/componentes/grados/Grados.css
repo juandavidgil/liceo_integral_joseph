@@ -1,0 +1,143 @@
+
+.grados {
+    min-height: 100vh;
+    padding: 90px 8%;
+    background: #f8f9fc;
+}
+
+.grados-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.grados-subtitulo {
+    color: #d49b36;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.grados-header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    color: #172b4d;
+    margin: 18px 0;
+}
+
+.grados-header p {
+    color: #687386;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.grados-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.grado-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grado-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.grado-card-imagen {
+    height: 260px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-color: #dce3ed;
+}
+
+.grado-card-numero {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    text-shadow: 0 2px 8px #333;
+}
+
+.grado-card-contenido {
+    padding: 25px;
+}
+
+.grado-card-contenido h2 {
+    color: #172b4d;
+    font-size: 23px;
+    margin: 0 0 12px;
+}
+
+.grado-card-contenido p {
+    color: #687386;
+    line-height: 1.6;
+    min-height: 50px;
+}
+
+.grado-card-boton {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #172b4d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.grado-card-boton:hover {
+    background: #d49b36;
+}
+
+@media (max-width: 768px) {
+    .grados {
+        padding: 60px 5%;
+    }
+
+    .grados-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grado-card-imagen {
+        height: 220px;
+    }
+}
+        .grados-volver-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+    padding: 0 20px;
+}
+
+.grados-volver {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border: 1px solid #d4af62;
+    border-radius: 30px;
+    color: #17365d;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.grados-volver:hover {
+    background-color: #17365d;
+    color: #ffffff;
+    border-color: #17365d;
+    transform: translateX(-4px);
+}

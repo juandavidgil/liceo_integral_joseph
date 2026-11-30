@@ -2,9 +2,11 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import "./css/Navbar.css";
+import { useNavigate } from "react-router-dom";
 
 function Navbar() {
   const [menuAbierto, setMenuAbierto] = useState(false);
+  const navigate = useNavigate();
 
   const navItems = [
     { name: "Inicio", path: "#inicio" },
@@ -68,6 +70,16 @@ function Navbar() {
             </motion.li>
           ))}
         </ul>
+        <button
+  type="button"
+  className="grados-btn mobile-grados"
+  onClick={() => {
+    navigate("/grados");
+    cerrarMenu();
+  }}
+>
+  Grados 2026
+</button>
 
         <button
           type="button"
@@ -79,6 +91,16 @@ function Navbar() {
         </button>
       </nav>
 
+          <motion.button
+        type="button"
+        onClick={() => navigate('/grados')}
+        whileHover={{ scale: 1.05 }}
+        whileTap={{ scale: 0.95 }}
+        className="grados-btn desktop-contact"
+      >
+        Grados 2026
+   
+      </motion.button>
       <motion.button
         type="button"
         onClick={WhatsApp}

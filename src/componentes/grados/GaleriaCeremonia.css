@@ -1,0 +1,263 @@
+
+.ceremonia-page {
+    min-height: 100vh;
+    background: #f7f8fb;
+    color: #172b4d;
+}
+
+.ceremonia-header {
+    background: linear-gradient(135deg, #102542, #243f62);
+    color: white;
+    padding: 65px 8% 75px;
+    text-align: center;
+}
+
+.ceremonia-volver {
+    display: block;
+    width: fit-content;
+    margin-bottom: 55px;
+    color: #e4bd70;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.ceremonia-header > span {
+    color: #e4bd70;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 800;
+}
+
+.ceremonia-header h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    margin: 20px 0;
+}
+
+.ceremonia-header p {
+    max-width: 650px;
+    margin: auto;
+    color: #d4ddeb;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.ceremonia-linea {
+    width: 65px;
+    height: 3px;
+    background: #d4a64f;
+    margin: 35px auto 0;
+}
+
+.ceremonia-seccion {
+    max-width: 1250px;
+    margin: auto;
+    padding: 65px 25px 20px;
+}
+
+.ceremonia-seccion-titulo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.ceremonia-seccion-titulo > span {
+    font-size: 36px;
+    color: #c69a4d;
+    font-weight: 800;
+}
+
+.ceremonia-seccion-titulo h2 {
+    margin: 0;
+    font-size: clamp(23px, 3vw, 30px);
+}
+
+.ceremonia-seccion-titulo p {
+    color: #788397;
+    margin: 8px 0 0;
+}
+
+.ceremonia-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 230px;
+    gap: 17px;
+}
+
+.ceremonia-foto {
+    position: relative;
+    display: block;
+    padding: 0;
+    border: 0;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #dce3ed;
+    cursor: pointer;
+}
+
+.ceremonia-foto:nth-child(5n + 1) {
+    grid-row: span 2;
+}
+
+.ceremonia-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s, filter .5s;
+}
+
+.ceremonia-foto:hover img {
+    transform: scale(1.07);
+    filter: brightness(.75);
+}
+
+.ceremonia-foto span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 38px;
+    opacity: 0;
+    transition: .3s;
+}
+
+.ceremonia-foto:hover span {
+    opacity: 1;
+}
+
+.ceremonia-footer {
+    margin-top: 80px;
+    padding: 65px 20px;
+    text-align: center;
+    background: #142846;
+    color: white;
+}
+
+.ceremonia-footer h2 {
+    font-size: clamp(23px, 4vw, 35px);
+    margin-bottom: 25px;
+}
+
+.ceremonia-footer a {
+    display: inline-block;
+    background: #d4a64f;
+    color: #172b4d;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.ceremonia-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(5, 12, 24, .96);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+.ceremonia-lightbox > img {
+    max-width: 90%;
+    max-height: 82vh;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.ceremonia-cerrar,
+.ceremonia-anterior,
+.ceremonia-siguiente {
+    position: absolute;
+    border: none;
+    background: rgba(255,255,255,.12);
+    color: white;
+    cursor: pointer;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    transition: .3s;
+}
+
+.ceremonia-cerrar {
+    top: 25px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    font-size: 30px;
+}
+
+.ceremonia-anterior,
+.ceremonia-siguiente {
+    width: 48px;
+    height: 48px;
+    font-size: 36px;
+}
+
+.ceremonia-anterior {
+    left: 25px;
+}
+
+.ceremonia-siguiente {
+    right: 25px;
+}
+
+.ceremonia-cerrar:hover,
+.ceremonia-anterior:hover,
+.ceremonia-siguiente:hover {
+    background: #d4a64f;
+    color: #172b4d;
+}
+
+.ceremonia-contador {
+    position: absolute;
+    bottom: 22px;
+    color: white;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .ceremonia-header {
+        padding: 40px 7% 55px;
+    }
+
+    .ceremonia-volver {
+        margin-bottom: 40px;
+    }
+
+    .ceremonia-seccion {
+        padding: 45px 15px 10px;
+    }
+
+    .ceremonia-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 170px;
+        gap: 10px;
+    }
+
+    .ceremonia-foto:nth-child(5n + 1) {
+        grid-row: span 1;
+    }
+
+    .ceremonia-lightbox {
+        padding: 50px 10px;
+    }
+
+    .ceremonia-lightbox > img {
+        max-width: 100%;
+        max-height: 75vh;
+    }
+
+    .ceremonia-anterior {
+        left: 8px;
+    }
+
+    .ceremonia-siguiente {
+        right: 8px;
+    }
+}
+ 

@@ -14,13 +14,20 @@
   --nav-shadow: 0 8px 30px rgba(30, 58, 138, 0.08);
 }
 
-/* TIPOGRAFÍA */
-.navbar {
-  font-family: 'Poppins', sans-serif;
+/* CONFIGURACIÓN GENERAL */
+.navbar,
+.navbar * {
   box-sizing: border-box;
 }
 
-/* NAVBAR */
+.navbar {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ==============================
+   NAVBAR PRINCIPAL
+============================== */
+
 .navbar {
   position: fixed;
   top: 0;
@@ -40,7 +47,10 @@
   transition: 0.4s ease;
 }
 
-/* LOGO */
+/* ==============================
+   LOGO
+============================== */
+
 .logo {
   flex-shrink: 0;
   text-decoration: none;
@@ -76,7 +86,10 @@
   }
 }
 
-/* NAVEGACIÓN */
+/* ==============================
+   NAVEGACIÓN
+============================== */
+
 .navbar-nav {
   display: flex;
   align-items: center;
@@ -125,7 +138,10 @@
   width: 100%;
 }
 
-/* BOTÓN CONTACTO */
+/* ==============================
+   BOTÓN CONTACTO
+============================== */
+
 .contact-btn {
   display: inline-flex;
   align-items: center;
@@ -160,7 +176,40 @@
   display: none;
 }
 
-/* BOTÓN HAMBURGUESA */
+/* ==============================
+   BOTÓN GRADOS
+============================== */
+
+.grados-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-shrink: 0;
+  border: none;
+  cursor: pointer;
+  padding: 12px 23px;
+  border-radius: 30px;
+  background: #FFE047;
+  color: #1E3A8A;
+  font-size: 0.82rem;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.grados-btn:hover {
+  box-shadow: 0 10px 25px rgba(255, 224, 71, 0.4);
+  transform: translateY(-2px);
+}
+
+.mobile-grados {
+  display: none;
+}
+
+/* ==============================
+   BOTÓN HAMBURGUESA
+============================== */
+
 .menu-toggle {
   display: none;
   width: 43px;
@@ -173,20 +222,24 @@
   border-radius: 12px;
   background: #eff5ff;
   cursor: pointer;
+  position: relative;
+  z-index: 1002;
+  flex-shrink: 0;
 }
 
 .menu-toggle span {
   display: block;
   width: 23px;
-  height: 2.5px;
+  height: 3px;
   border-radius: 5px;
   background: var(--primary);
   transition: 0.35s ease;
 }
 
 /* ANIMACIÓN HAMBURGUESA */
+
 .menu-toggle.active span:nth-child(1) {
-  transform: translateY(8.5px) rotate(45deg);
+  transform: translateY(9px) rotate(45deg);
 }
 
 .menu-toggle.active span:nth-child(2) {
@@ -195,11 +248,15 @@
 }
 
 .menu-toggle.active span:nth-child(3) {
-  transform: translateY(-8.5px) rotate(-45deg);
+  transform: translateY(-9px) rotate(-45deg);
 }
 
-/* TABLET Y MÓVILES */
+/* ==============================
+   TABLETS Y MÓVILES
+============================== */
+
 @media (max-width: 1000px) {
+
   .navbar {
     min-height: 68px;
     padding: 0 5%;
@@ -209,16 +266,20 @@
     font-size: 1.2rem;
   }
 
+  /* Mostrar hamburguesa */
+
   .menu-toggle {
-    display: flex;
-    flex-shrink: 0;
+    display: flex !important;
   }
 
+  /* Ocultar botones de escritorio */
+
   .desktop-contact {
-    display: none;
+    display: none !important;
   }
 
   /* MENÚ DESPLEGABLE */
+
   .navbar-nav {
     position: absolute;
     top: 100%;
@@ -243,6 +304,8 @@
       padding 0.35s ease,
       visibility 0.35s;
   }
+
+  /* MENÚ ABIERTO */
 
   .navbar-nav.menu-abierto {
     max-height: 600px;
@@ -279,16 +342,27 @@
     padding-left: 12px;
   }
 
-  .mobile-contact {
+  /* BOTONES DENTRO DEL MENÚ */
+
+  .mobile-contact,
+  .mobile-grados {
     display: inline-flex;
     width: 100%;
-    margin-top: 20px;
+    margin-top: 15px;
     padding: 14px;
+  }
+
+  .mobile-grados {
+    justify-content: center;
   }
 }
 
-/* MÓVILES PEQUEÑOS */
+/* ==============================
+   MÓVILES PEQUEÑOS
+============================== */
+
 @media (max-width: 400px) {
+
   .navbar {
     min-height: 64px;
     padding: 0 4%;
@@ -302,16 +376,25 @@
     width: 40px;
     height: 40px;
   }
+
+  .menu-toggle span {
+    width: 21px;
+  }
 }
 
-/* ACCESIBILIDAD */
+/* ==============================
+   ACCESIBILIDAD
+============================== */
+
 @media (prefers-reduced-motion: reduce) {
+
   .navbar,
   .logo span::after,
   .nav-links a,
   .nav-links a::after,
   .contact-btn,
   .contact-btn span,
+  .grados-btn,
   .menu-toggle span,
   .navbar-nav {
     animation: none;
