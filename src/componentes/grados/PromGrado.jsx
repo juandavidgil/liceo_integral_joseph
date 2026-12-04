@@ -39,7 +39,7 @@ function PromGrado() {
                 {
                     titulo: "Ceremonia de Grados",
                     imagenes: imagenesGrado
-                }
+                } 
             ]}
         />
     );
